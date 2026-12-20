@@ -3,7 +3,7 @@
 
 package:
   name: r-ggragged
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: feafd0025451230350ad1471634bbf06c6fdaa22965d6dbca51feca2199a272d
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
